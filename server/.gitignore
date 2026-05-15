@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Secrets and Environment Config
+.env
+config.env
+.env.dev
+.env.prod
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local Database / Storage (if applicable)
+data/
+db/
+dump/
+
+# Uploaded Files / Media (if users upload images/files to the server)
+server/public/uploads/
+uploads/
+
+# IDEs and System Files
+.vscode/
+.idea/
+.DS_Store
